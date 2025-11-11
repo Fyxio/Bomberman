@@ -1,0 +1,35 @@
+/* Centrage global de la page */
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: black;
+    margin: 0;
+}
+
+/* Conteneur principal (titre + canvas) */
+.game-container {
+    display: flex;
+    flex-direction: column; /* empile le h1 au-dessus du canvas */
+    align-items: center;
+    gap: 15px;
+}
+
+/* Titre rétro avec effet “arcade” */
+h1 {
+    color: white;
+    text-align: center;
+    font-family: 'Press Start 2P', 'Arial', sans-serif;
+    font-size: 24px;
+    text-shadow: 0 0 5px #ff4444, 0 0 10px #ff0000, 0 0 20px #ff8800;
+    margin: 0;
+}
+
+/* Canvas du jeu */
+canvas {
+    image-rendering: pixelated;
+    image-rendering: crisp-edges;
+    border: 2px solid white;
+    background-color: black;
+}
